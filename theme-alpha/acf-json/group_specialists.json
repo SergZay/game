@@ -1,0 +1,138 @@
+{
+	"key": "group_6873a001",
+	"title": "Спеціалісти",
+	"fields": [
+		{
+			"key": "field_6873a010",
+			"label": "Спеціалісти",
+			"name": "specialists",
+			"type": "repeater",
+			"instructions": "",
+			"required": 0,
+			"min": 0,
+			"max": 0,
+			"layout": "block",
+			"button_label": "Додати спеціаліста",
+			"sub_fields": [
+				{
+					"key": "field_6873a011",
+					"label": "Спеціаліст",
+					"name": "specialist",
+					"type": "text",
+					"instructions": "",
+					"required": 1,
+					"placeholder": "Ім'я та прізвище",
+					"parent_repeater": "field_6873a010"
+				},
+				{
+					"key": "field_6873a012",
+					"label": "Напрямок терапії",
+					"name": "therapy_direction",
+					"type": "select",
+					"instructions": "",
+					"required": 1,
+					"choices": {
+						"cbt": "Когнітивно-поведінкова терапія",
+						"motivational": "Мотиваційне інтерв'ювання",
+						"gestalt": "Гештальт-терапія",
+						"body": "Тілесно-орієнтована терапія",
+						"group": "Групова терапія залежностей",
+						"family": "Сімейна терапія",
+						"psychodrama": "Психодрама"
+					},
+					"default_value": "",
+					"allow_null": 0,
+					"multiple": 0,
+					"ui": 1,
+					"return_format": "label",
+					"parent_repeater": "field_6873a010"
+				},
+				{
+					"key": "field_6873a013",
+					"label": "Формат",
+					"name": "format",
+					"type": "radio",
+					"instructions": "",
+					"required": 1,
+					"choices": {
+						"online": "Онлайн",
+						"offline": "Офлайн",
+						"mixed": "Змішаний"
+					},
+					"default_value": "online",
+					"layout": "horizontal",
+					"return_format": "value",
+					"parent_repeater": "field_6873a010"
+				},
+				{
+					"key": "field_6873a014",
+					"label": "Ціна",
+					"name": "price",
+					"type": "number",
+					"instructions": "Вартість сесії у гривнях",
+					"required": 0,
+					"placeholder": "1500",
+					"min": 0,
+					"step": 50,
+					"append": "грн",
+					"parent_repeater": "field_6873a010"
+				},
+				{
+					"key": "field_6873a015",
+					"label": "Опис ситуації",
+					"name": "situation",
+					"type": "textarea",
+					"instructions": "Опишіть запит або ситуацію клієнта",
+					"required": 0,
+					"placeholder": "",
+					"rows": 4,
+					"new_lines": "wpautop",
+					"parent_repeater": "field_6873a010"
+				},
+				{
+					"key": "field_6873a016",
+					"label": "Результат",
+					"name": "result",
+					"type": "textarea",
+					"instructions": "Опишіть результат роботи",
+					"required": 0,
+					"placeholder": "",
+					"rows": 4,
+					"new_lines": "wpautop",
+					"parent_repeater": "field_6873a010"
+				},
+				{
+					"key": "field_6873a017",
+					"label": "Фото",
+					"name": "photo",
+					"type": "image",
+					"instructions": "",
+					"required": 0,
+					"return_format": "array",
+					"preview_size": "medium",
+					"library": "all",
+					"parent_repeater": "field_6873a010"
+				}
+			]
+		}
+	],
+	"location": [
+		[
+			{
+				"param": "post_type",
+				"operator": "==",
+				"value": "page"
+			}
+		]
+	],
+	"menu_order": 0,
+	"position": "normal",
+	"style": "default",
+	"label_placement": "top",
+	"instruction_placement": "label",
+	"hide_on_screen": "",
+	"active": true,
+	"description": "",
+	"show_in_rest": 0,
+	"modified": 1750464000
+}

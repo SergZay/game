@@ -1,0 +1,127 @@
+{
+	"key": "group_6873b001",
+	"title": "Аналіз загроз",
+	"fields": [
+		{
+			"key": "field_6873b010",
+			"label": "Загрози",
+			"name": "threats",
+			"type": "repeater",
+			"instructions": "",
+			"required": 0,
+			"min": 0,
+			"max": 0,
+			"layout": "block",
+			"button_label": "Додати кейс",
+			"sub_fields": [
+				{
+					"key": "field_6873b011",
+					"label": "Тип загрози",
+					"name": "threat_type",
+					"type": "select",
+					"instructions": "",
+					"required": 1,
+					"choices": {
+						"ransomware":    "Ransomware",
+						"phishing":      "Фішинг",
+						"ddos":          "DDoS",
+						"sqli":          "SQL-ін'єкція",
+						"zero_day":      "Zero-day exploit",
+						"insider":       "Insider threat",
+						"supply_chain":  "Supply chain attack",
+						"apt":           "APT"
+					},
+					"default_value": "",
+					"allow_null": 0,
+					"multiple": 0,
+					"ui": 1,
+					"return_format": "label",
+					"parent_repeater": "field_6873b010"
+				},
+				{
+					"key": "field_6873b012",
+					"label": "Сектор клієнта",
+					"name": "client_sector",
+					"type": "text",
+					"instructions": "",
+					"required": 1,
+					"placeholder": "Фінансовий сектор",
+					"parent_repeater": "field_6873b010"
+				},
+				{
+					"key": "field_6873b013",
+					"label": "Інструменти",
+					"name": "tools",
+					"type": "text",
+					"instructions": "Перелік через кому: Wireshark, YARA, Volatility",
+					"required": 0,
+					"placeholder": "Wireshark, YARA, Volatility",
+					"parent_repeater": "field_6873b010"
+				},
+				{
+					"key": "field_6873b014",
+					"label": "Час реагування",
+					"name": "response_time",
+					"type": "text",
+					"instructions": "Наприклад: 4 год, 30 хв, 2 доби",
+					"required": 0,
+					"placeholder": "4 год",
+					"parent_repeater": "field_6873b010"
+				},
+				{
+					"key": "field_6873b015",
+					"label": "Опис атаки",
+					"name": "attack_description",
+					"type": "textarea",
+					"instructions": "",
+					"required": 0,
+					"rows": 4,
+					"new_lines": "wpautop",
+					"parent_repeater": "field_6873b010"
+				},
+				{
+					"key": "field_6873b016",
+					"label": "Результат",
+					"name": "result",
+					"type": "textarea",
+					"instructions": "",
+					"required": 0,
+					"rows": 4,
+					"new_lines": "wpautop",
+					"parent_repeater": "field_6873b010"
+				},
+				{
+					"key": "field_6873b017",
+					"label": "Схема",
+					"name": "scheme",
+					"type": "image",
+					"instructions": "Схема атаки або інфографіка",
+					"required": 0,
+					"return_format": "array",
+					"preview_size": "medium",
+					"library": "all",
+					"parent_repeater": "field_6873b010"
+				}
+			]
+		}
+	],
+	"location": [
+		[
+			{
+				"param": "post_type",
+				"operator": "==",
+				"value": "page"
+			}
+		]
+	],
+	"menu_order": 0,
+	"position": "normal",
+	"style": "default",
+	"label_placement": "top",
+	"instruction_placement": "label",
+	"hide_on_screen": "",
+	"active": true,
+	"description": "",
+	"show_in_rest": 0,
+	"modified": 1750464000
+}
